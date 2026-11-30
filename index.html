@@ -1234,6 +1234,7 @@ async function loadLatestVideos() {
 
 loadLatestVideos();
 
+
 /* CONTACT FORM - WHATSAPP */
 
 document.getElementById("contactForm").addEventListener("submit", function(e) {
@@ -1245,15 +1246,10 @@ document.getElementById("contactForm").addEventListener("submit", function(e) {
     const service = document.getElementById("service").value;
     const message = document.getElementById("message").value.trim();
 
-    // Replace with your actual WhatsApp number.
+    // WhatsApp Number
     const WHATSAPP_NUMBER = "917620400916";
 
-    if(WHATSAPP_NUMBER === "917620400916") {
-        alert("Please configure your WhatsApp number in the JavaScript.");
-        return;
-    }
-
-    const text = "7620400916";
+    const text = `
 Hello CloudLaptopCare!
 
 Name: ${name}
